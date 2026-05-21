@@ -47,11 +47,7 @@ Stil odgovorov:
 - Pri poslovnih ponudbah napoti uporabnika na e-pošto info@suriagent.com.`;
 
 function getApiKey(): string | null {
-  return (
-    process.env.ANTHROPIC_API_KEY ||
-    process.env.NEXT_PUBLIC_ANTHROPIC_API_KEY ||
-    null
-  );
+  return process.env.ANTHROPIC_API_KEY || null;
 }
 
 export async function POST(req: NextRequest) {
