@@ -85,7 +85,7 @@ export async function POST(req: NextRequest) {
           };
 
           const response = await client.messages.stream({
-            model: process.env.CLAUDE_MODEL || "claude-opus-4-7",
+            model: process.env.CLAUDE_MODEL || "claude-sonnet-4-6",
             max_tokens: 1024,
             system: SYSTEM_PROMPT,
             messages: messages.map((m: { role: string; content: string }) => ({
